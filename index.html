@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#080706" />
+    <meta name="description" content="A cinematic, interactive 3D art museum where masterpieces defy gravity." />
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="importmap">
+      {"imports":{"three":"/vendor/three.module.js","gsap":"/vendor/gsap/index.js"}}
+    </script>
+    <title>无限美术馆 · The Infinite Gallery</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene" aria-label="互动三维美术馆 / Interactive 3D gallery"></canvas>
+
+      <div id="loading" class="loading" role="status">
+        <div class="loading-mark">IG</div>
+        <div class="loading-line"><i></i></div>
+        <p>正在汇聚藏品 · Assembling the collection</p>
+      </div>
+
+      <header class="brand chrome">
+        <p class="eyebrow">艺术史星云 <span lang="en">Nebulae of Art History</span></p>
+        <h1>无限美术馆 <span lang="en">The Infinite Gallery</span></h1>
+      </header>
+
+      <button id="skipIntro" class="skip chrome">跳过开场 <span lang="en">Skip intro</span></button>
+      <nav id="periodNav" class="period-nav chrome" aria-label="艺术史时期 / Art history periods"></nav>
+      <div id="cloudLabels" class="cloud-labels chrome"></div>
+      <p class="timeline-note chrome">年份为本馆展品年代，地域与流派可并行。<small lang="en">Dates refer to exhibited works. Traditions overlap.</small></p>
+      <section id="periodGuide" class="period-guide chrome" hidden aria-labelledby="guideTitle">
+        <h2 id="guideTitle"></h2>
+        <p id="guideTitleEn" lang="en"></p>
+        <p id="guideText"></p>
+        <p id="guideTextEn" lang="en"></p>
+        <button id="guideArtwork"></button>
+        <details id="periodAbout">
+          <summary>时期介绍 <small lang="en">About this period</small></summary>
+          <p id="periodIntroZh"></p>
+          <p id="periodIntroEn" lang="en"></p>
+        </details>
+        <details id="periodCollection">
+          <summary id="periodCollectionLabel"></summary>
+          <ul id="periodWorks"></ul>
+        </details>
+      </section>
+
+      <div id="hoverLabel" class="hover-label" aria-hidden="true">
+        <span></span><small></small>
+      </div>
+
+      <div class="explore-hint chrome">
+        <i></i><span>拖动探索 · 点击看画</span><span lang="en">Drag to explore · Click an artwork</span>
+      </div>
+
+      <nav class="controls chrome" aria-label="美术馆控制 / Gallery controls">
+        <button id="soundBtn" aria-pressed="false"><span>声音 <small lang="en">Sound</small></span><i>关 · Off</i></button>
+        <button id="cinematicBtn"><span>电影模式 <small lang="en">Cinematic</small></span></button>
+        <button id="ratioBtn"><span>画幅 <small lang="en">Frame</small></span><i>16:9</i></button>
+        <button id="fullscreenBtn"><span>全屏 <small lang="en">Fullscreen</small></span></button>
+        <button id="resetBtn"><span>复位 <small lang="en">Reset view</small></span></button>
+      </nav>
+
+      <div id="cinematicBadge" class="cinematic-badge">
+        <span>电影模式 · Cinematic</span><i></i><b>Esc 退出 · Exit</b>
+      </div>
+
+      <aside id="artPanel" class="art-panel" aria-hidden="true">
+        <button id="closeArt" class="close" aria-label="返回美术馆 / Return to gallery">×</button>
+        <p id="artPeriod" class="panel-kicker"></p>
+        <p id="artMovement" class="panel-kicker"></p>
+        <h2 id="artTitle"></h2>
+        <p id="artTitleEn" class="title-en" lang="en"></p>
+        <p id="artArtist" class="artist"></p>
+        <div class="rule"></div>
+        <p id="artDescription" class="description"></p>
+        <p id="artDescriptionEn" class="description" lang="en"></p>
+        <p class="source"><a id="artSource" target="_blank" rel="noopener noreferrer"></a></p>
+        <div class="art-actions">
+          <button id="prevArt">上一幅 <span lang="en">Previous</span></button>
+          <div><button id="zoomOut" aria-label="缩小 / Zoom out">−</button><button id="zoomIn" aria-label="放大 / Zoom in">+</button></div>
+          <button id="nextArt">下一幅 <span lang="en">Next</span></button>
+        </div>
+        <button id="returnBtn" class="return">返回美术馆 <span lang="en">Return to gallery</span></button>
+      </aside>
+
+      <div id="portraitFrame" class="portrait-frame" aria-hidden="true"></div>
+      <div class="vignette"></div>
+      <div class="grain"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

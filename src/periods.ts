@@ -1,0 +1,77 @@
+export const periods = [
+  { zh: '文艺复兴', en: 'Renaissance', years: '1434–1538', color: '#e9ad72', center: [-5, 4.5, 1], movements: ['Early Renaissance', 'High Renaissance', 'Northern Renaissance', 'Venetian Renaissance'] },
+  { zh: '巴洛克与荷兰黄金时代', en: 'Baroque & Dutch Golden Age', years: '1642–1665', color: '#e29269', center: [5.5, 9, -2], movements: ['Spanish Baroque', 'Flemish Baroque', 'Dutch Golden Age'] },
+  { zh: '浪漫主义与现实主义', en: 'Romanticism & Realism', years: 'c. 1818–1871', color: '#cda4ed', center: [-6, 13, 1], movements: ['Romanticism', 'Realism', 'Aestheticism', 'Barbizon School', 'Hudson River School'] },
+  { zh: '江户时代 · 浮世绘', en: 'Edo Period · Ukiyo-e', years: 'c. 1831', color: '#88cfe6', center: [5, 17.5, -3], movements: ['Ukiyo-e'] },
+  { zh: '印象派及其之后', en: 'Impressionism & After', years: '1872–1916', color: '#8ddbc2', center: [-5, 22, -2], movements: ['Impressionism', 'Neo-Impressionism', 'Post-Impressionism'] },
+  { zh: '世纪之交的先锋艺术', en: 'Turn-of-the-Century Avant-Garde', years: '1893–1908', color: '#e796bf', center: [5, 26.5, 0], movements: ['Expressionism', 'Vienna Secession', 'Symbolism', 'Post-Impressionist Urban Painting'] },
+  { zh: '二十世纪的绘画', en: 'Twentieth-Century Painting', years: '1930–1942', color: '#a4b9ff', center: [-3.5, 31, -4], movements: ['Regionalism', 'De Stijl', 'American Realism', 'Early Modernism', 'American Impressionism', 'American Modernism'] },
+];
+
+export const periodTours = [
+  { hero: 'birth-venus', zh: '神话人物如何获得了人的姿态？', en: 'How did figures from myth take on human gestures?' },
+  { hero: 'pearl-earring', zh: '画家怎样用一束光让人物从暗处浮现？', en: 'How does a shaft of light bring a figure out of darkness?' },
+  { hero: 'wanderer', zh: '当人物背对我们，风景会变成谁的视野？', en: 'Whose view is the landscape when the figure turns away?' },
+  { hero: 'great-wave', zh: '巨浪压向舟船，为什么视线最终落在远处的富士山？', en: 'As the wave towers over the boats, why does your eye land on Mount Fuji?' },
+  { hero: 'impression-sunrise', zh: '光线如何改变我们看到的颜色？', en: 'How does light change the colors we see?' },
+  { hero: 'the-scream', zh: '如果情绪能改写风景，天空会是什么样子？', en: 'What would the sky look like if emotion could reshape a landscape?' },
+  { hero: 'nighthawks', zh: '一扇明亮的窗，如何让空街显得更寂寞？', en: 'How can a bright window make an empty street feel lonelier?' },
+];
+
+export const periodIntroductions = [
+  ['意大利画家借助透视、人体研究和古典神话，探索如何在平面上建立可信的空间。与此同时，北方画家用油彩的透明层次表现织物、金属与室内光线。对照意大利祭坛画与北方肖像，可以看到两种不同的写实路径。', 'Italian artists explored perspective, anatomy, and classical mythology to create convincing pictorial spaces. In northern Europe, layers of oil paint rendered textiles, metal, and interior light in minute detail. Compare an Italian altarpiece with a northern portrait to see two approaches to realism.'],
+  ['十七世纪的巴洛克艺术常用强烈明暗和动态构图，把观者拉入宗教故事或宫廷场景。荷兰共和国的市场则为肖像、静物、风景和家庭场景带来更多空间。留意光线如何既能制造戏剧高潮，也能让日常的一刻变得值得凝视。', 'Seventeenth-century Baroque artists often used sharp contrasts and animated compositions to draw viewers into religious or courtly scenes. In the Dutch Republic, a thriving market also supported portraits, still lifes, landscapes, and domestic scenes. Notice how light can heighten drama or make an ordinary moment worth looking at.'],
+  ['十九世纪的浪漫主义常借风暴、荒野与历史事件表现个人感受和自然的崇高。世纪中叶的现实主义转向劳动、乡村与当代日常，把此前少受重视的生活搬进大型画作。两者对人物尺度和风景的处理，透露出它们分别希望观众关注什么。', 'Romantic painters turned to storms, wilderness, and history to evoke subjective experience and the sublime. Mid-century Realists gave labor, rural life, and contemporary subjects a place on ambitious canvases. Compare the scale of figures and the treatment of landscape to see where each approach directs your attention.'],
+  ['江户时代的浮世绘通过绘师、刻工与印工合作，把都市风尚、歌舞伎和旅行名胜带入大众生活。多色木版印刷让清晰轮廓与平涂色块并存。试着比较北斋与广重如何处理天气、水面和远近关系。', 'In Edo-period Japan, designers, block carvers, and printers collaborated to bring urban fashions, kabuki, and famous views to a wide audience. Multicolor woodblock printing favored crisp outlines and flat areas of color. Compare how Hokusai and Hiroshige handle weather, water, and distance.'],
+  ['印象派常将短促的笔触并置，捕捉户外光线和现代生活的瞬息变化。之后，修拉研究色点的视觉混合，塞尚用色块建构形体，梵高则让色彩和笔触传达感受。沿着这团星云看下去，同一种对颜色的关注会走向不同的方向。', 'Impressionists juxtaposed broken brushstrokes to capture changing light and fleeting scenes of modern life. Seurat later explored the optical mixing of dots, Cézanne built form through color, and Van Gogh used color and brushwork expressively. Follow the nebula to see how an interest in color led in different directions.'],
+  ['十九世纪末到二十世纪初，一些艺术家以象征、装饰与变形表达梦境、欲望和焦虑。在维也纳，分离派让绘画与设计相互渗透；表现主义者则常用不自然的色彩和紧张的线条放大情绪。比较这些作品如何改变我们对人物与风景的感受。', 'Around the turn of the century, artists used symbolism, ornament, and distortion to evoke dreams, desire, and anxiety. The Vienna Secession brought painting and design closer together, while Expressionists heightened feeling through unexpected colors and strained lines. Compare how these choices change the way you experience a figure or landscape.'],
+  ['二十世纪前半叶的绘画有多种并行路径。蒙德里安从风景转向线条和几何色块，哈特利用简化的形状改写地方风景，霍珀则通过窗户和街道观察城市生活。可以从一个问题开始看：每位画家保留了哪些现实细节，又主动舍弃了什么？', 'Early twentieth-century painting took several paths at once. Mondrian moved from landscapes to lines and geometric color, Hartley simplified the shapes of places he knew, and Hopper observed city life through windows and streets. Ask which details each painter kept and which they deliberately left out.'],
+] as const;
+
+export const movementZh: Record<string, string> = {
+  'Early Renaissance': '早期文艺复兴', 'High Renaissance': '文艺复兴盛期',
+  'Northern Renaissance': '北方文艺复兴', 'Venetian Renaissance': '威尼斯文艺复兴',
+  'Dutch Golden Age': '荷兰黄金时代', 'Spanish Baroque': '西班牙巴洛克',
+  'Romanticism': '浪漫主义', 'Realism': '现实主义', 'Aestheticism': '唯美主义',
+  'Ukiyo-e': '浮世绘', 'Impressionism': '印象派', 'Neo-Impressionism': '新印象派',
+  'Post-Impressionism': '后印象派', 'Expressionism': '表现主义',
+  'Vienna Secession': '维也纳分离派', 'Regionalism': '美国地方主义',
+  'De Stijl': '风格派', 'American Realism': '美国现实主义',
+  'Flemish Baroque': '佛兰德斯巴洛克', 'Barbizon School': '巴比松画派',
+  'Hudson River School': '哈德逊河画派', 'Symbolism': '象征主义',
+  'Post-Impressionist Urban Painting': '后印象派都市题材',
+  'Early Modernism': '早期现代主义', 'American Impressionism': '美国印象派', 'American Modernism': '美国现代主义',
+};
+
+export const artworkZh: Record<string, [title: string, artist: string, description: string]> = {
+  'starry-night': ['星月夜', '文森特·梵高', '圣雷米上空，星光如潮水般翻涌。梵高让笔触化作节奏，以静谧的村庄映衬充满运动感的夜空。'],
+  'sunflowers': ['向日葵', '文森特·梵高', '梵高在阿尔勒把一瓶花变成关于黄色的实验。厚重的笔触写出每朵花从盛放到凋萎的不同状态。'],
+  'mona-lisa': ['蒙娜丽莎', '列奥纳多·达·芬奇', '神情难以捉摸的坐像背后，是笼罩在薄雾中的想象风景。达·芬奇以晕涂法消融轮廓，让表情与远景仿佛仍在变化。'],
+  'last-supper': ['最后的晚餐', '列奥纳多·达·芬奇', '基督刚刚宣布有人将背叛他。透视线、手势与人物分组将视线引向平静的中心，把宗教场景转化为一幕人性的戏剧。'],
+  'pearl-earring': ['戴珍珠耳环的少女', '约翰内斯·维米尔', '少女从暗处回眸，似乎只停留了一瞬。光落在嘴唇、眼睛和耳边，以极少的细节营造亲近感。'],
+  'water-lilies': ['睡莲', '克洛德·莫奈', '莫奈移去地平线，让倒影、水面和睡莲汇入同一片闪烁的色彩。花园的池塘成为观察光线与天气的画布。'],
+  'impression-sunrise': ['印象·日出', '克洛德·莫奈', '疏松的笔触勾勒出雾中的勒阿弗尔港。橙红的太阳在冷蓝灰的水面上跳动，这幅画的题名后来成为印象派的名称。'],
+  'birth-venus': ['维纳斯的诞生', '桑德罗·波提切利', '维纳斯立在贝壳上，被风吹向岸边。舒展的轮廓和理想化的姿态，比写实的体积更能传达画面的韵律。'],
+  'the-kiss': ['吻', '古斯塔夫·克里姆特', '相拥的身影融进金色与图案构成的衣袍。温柔而写实的面容与宝石般的纹饰相映，让亲密的一刻显得庄严。'],
+  'great-wave': ['神奈川冲浪里', '葛饰北斋', '巨浪卷向几艘小舟，远处的富士山却安然不动。北斋用鲜明的轮廓和尺度反差，将危险与节奏浓缩进一张版画。'],
+  'the-scream': ['呐喊', '爱德华·蒙克', '桥上的人物被翻涌的天色包围。扭曲的风景仿佛回应一声内心的呼喊，使难以言说的焦虑有了形状。'],
+  'night-watch': ['夜巡', '伦勃朗·范·莱因', '伦勃朗把市民卫队的集体肖像画成正在发生的事件。戏剧性的光线、交叠的人物与不同的手势为队伍注入动势。'],
+  'liberty': ['自由引导人民', '欧仁·德拉克洛瓦', '自由的化身带领不同阶层的人们跨过街垒。烟雾、高举的旗帜与急促的斜线，将一场刚刚发生的革命写入历史画。'],
+  'grande-jatte': ['大碗岛的星期日下午', '乔治·修拉', '巴黎人在阳光下的岛上散步和休息，姿态仿佛被定格。密布的色点在观看时彼此融合，让光学实验与日常生活相遇。'],
+  'wanderer': ['雾海上的旅人', '卡斯帕·大卫·弗里德里希', '独行者背对观众，俯瞰从雾海中露出的山峰。他的背影邀请我们站在同一视角，面对自然的辽阔与未知。'],
+  'american-gothic': ['美国哥特式', '格兰特·伍德', '一对神情严肃的人站在哥特复兴式住宅前。清晰的细节和紧凑的构图，让画面既具体又容得下不同的解读。'],
+  'whistlers-mother': ['灰与黑的排列第一号', '詹姆斯·麦克尼尔·惠斯勒', '画家的母亲安静侧坐，置身于克制的灰黑色调中。这幅肖像也体现惠斯勒对色彩和形状之间和谐关系的关注。'],
+  'arnolfini': ['阿尔诺芬尼夫妇像', '扬·凡·艾克', '衣着华贵的两人站在细节密布的房间里。小小的凸面镜扩展了空间，也让原本看不见的见证者进入画面。'],
+  'garden-delights': ['人间乐园', '希罗尼穆斯·博斯', '三联画从伊甸园走向不可思议的人间乐园，最终抵达充满乐器的地狱。密集而奇异的细节至今容纳着多重解读。'],
+  'las-meninas': ['宫娥', '迭戈·委拉斯开兹', '小公主、侍从和画家同处一室，镜子与交错的视线不断改变谁在看谁。宫廷肖像由此成为对绘画与观看的追问。'],
+  'milkmaid': ['倒牛奶的女仆', '约翰内斯·维米尔', '女仆专注地把牛奶倒进容器。精确的光线和朴素的质感，让一个平凡的动作呈现出罕见的安静与庄重。'],
+  'venus-urbino': ['乌尔比诺的维纳斯', '提香', '斜卧的女子在温暖的室内迎向观众的视线。饱和的色彩与柔和的过渡，让肌肤、织物与空间相互连通。'],
+  'creation-adam': ['创造亚当', '米开朗基罗', '上帝和亚当伸手相接，指尖之间留下窄窄的空隙。这个极简的动作凝聚着蓄势待发的力量，成为关于创造的代表性意象。'],
+  'school-athens': ['雅典学院', '拉斐尔', '古代哲学家聚在理想化的古典建筑中。拉斐尔以柏拉图和亚里士多德为中心，用清晰的空间组织不同方向的辩论。'],
+  'bal-du-moulin': ['煎饼磨坊的舞会', '皮埃尔-奥古斯特·雷诺阿', '朋友们在蒙马特的露天舞场聚会。斑驳的午后光线、碎开的色块与柔软的边缘，让人群显得鲜活而轻盈。'],
+  'fighting-temeraire': ['战舰无畏号', '约瑟夫·马洛德·威廉·透纳', '蒸汽拖船把老战舰拉向最后的泊位。透纳将工业时代的机械与燃烧般的晚霞放在一起，为正在远去的时代作画。'],
+  'olympia': ['奥林匹亚', '爱德华·马奈', '画中的女子以笃定的目光迎向观众。扁平的空间、鲜明的光线和当代题材，挑战了学院派裸体画的惯例。'],
+  'red-blue-yellow': ['红、蓝、黄构成', '皮特·蒙德里安', '黑线与原色在不对称中取得平衡。蒙德里安借最基本的形式探索一种秩序，在看似静止的画面里留下张力与节奏。'],
+  'nighthawks': ['夜游者', '爱德华·霍珀', '四个人相聚在深夜餐馆明亮的玻璃窗内。空荡的街道与电影般的取景，使寻常的城市一角成为孤独的写照。'],
+  'bedroom-arles': ['卧室', '文森特·梵高', '梵高以倾斜的平面、坚定的轮廓和鲜明色彩描绘阿尔勒的卧室。不稳定的透视让本应安静的房间带有强烈的情绪。'],
+};
