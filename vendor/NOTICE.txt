@@ -1,0 +1,4 @@
+Three.js is distributed under the MIT License. See THREE-LICENSE.txt.
+GSAP is distributed under the GSAP Standard License:
+https://gsap.com/standard-license/
+These components retain their own copyright and license terms.
