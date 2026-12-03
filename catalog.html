@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#12100e">
+<title>无限美术馆 · 轻量画册 / Lightweight catalog</title>
+<style>
+:root{color-scheme:dark;background:#12100e;color:#f3e8d7;font-family:system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0}main{max-width:1050px;padding:clamp(20px,5vw,64px);margin:auto}
+a{color:#e5be80;text-underline-offset:3px}h1,h2,h3,p{margin:0}h1{font:500 clamp(32px,7vw,58px)/1.1 Georgia,serif}
+.subtitle{margin:9px 0 18px;color:#d4bd9f}nav{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0}
+nav a{padding:8px 11px;border:1px solid #6d573d;color:#f3e8d7;font-size:.92rem}
+section{padding:26px 0 36px;border-top:1px solid #5c4937;scroll-margin-top:12px}
+section header p{margin-top:5px;color:var(--accent)}details{padding:14px 0 20px;color:#d9cbb9}
+summary{cursor:pointer}details p{margin:8px 0;max-width:75ch;line-height:1.6}
+.artworks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,155px),1fr));gap:12px}
+article{min-width:0;padding:12px;border:1px solid #514030;background:#1d1813}
+article img{display:block;width:100%;aspect-ratio:var(--ratio);max-height:200px;object-fit:contain;background:#16120e;margin-bottom:10px}
+article h3{font-size:1rem}article p{line-height:1.35;margin-top:5px;overflow-wrap:anywhere}
+.meta{font-size:.8rem;color:#d1baa2}
+</style></head>
+<body><main><header><h1>无限美术馆</h1><p class="subtitle">100 幅馆藏 · The Infinite Gallery</p>
+<a href="./">进入 3D 星云 · Explore in 3D</a></header>
+<nav aria-label="按时期浏览 / Browse by period"><a href="#era-1">文艺复兴</a><a href="#era-2">巴洛克与荷兰黄金时代</a><a href="#era-3">浪漫主义与现实主义</a><a href="#era-4">江户时代 · 浮世绘</a><a href="#era-5">印象派及其之后</a><a href="#era-6">世纪之交的先锋艺术</a><a href="#era-7">二十世纪的绘画</a></nav>
+<section id="era-1" style="--accent:#e9ad72">
+      <header><h2>文艺复兴</h2><p lang="en">Renaissance · 18</p></header>
+      <details><summary>时期介绍 · About this period</summary>
+      <p>意大利画家借助透视、人体研究和古典神话，探索如何在平面上建立可信的空间。与此同时，北方画家用油彩的透明层次表现织物、金属与室内光线。对照意大利祭坛画与北方肖像，可以看到两种不同的写实路径。</p><p lang="en">Italian artists explored perspective, anatomy, and classical mythology to create convincing pictorial spaces. In northern Europe, layers of oil paint rendered textiles, metal, and interior light in minute detail. Compare an Italian altarpiece with a northern portrait to see two approaches to realism.</p></details>
+      <div class="artworks"><article id="mona-lisa">
+        <a href="./artworks/mona-lisa.jpg" aria-label="蒙娜丽莎 · 大图 / Larger image"><img src="./artworks/thumbs/mona-lisa.jpg" loading="lazy" decoding="async" alt="蒙娜丽莎" style="--ratio:0.67"></a>
+        <h3>蒙娜丽莎</h3><p lang="en">Mona Lisa</p>
+        <p class="meta">列奥纳多·达·芬奇 · c. 1503–1519<br><span lang="en">Leonardo da Vinci</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Mona_Lisa.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="last-supper">
+        <a href="./artworks/last-supper.jpg" aria-label="最后的晚餐 · 大图 / Larger image"><img src="./artworks/thumbs/last-supper.jpg" loading="lazy" decoding="async" alt="最后的晚餐" style="--ratio:1.919"></a>
+        <h3>最后的晚餐</h3><p lang="en">The Last Supper</p>
+        <p class="meta">列奥纳多·达·芬奇 · c. 1495–1498<br><span lang="en">Leonardo da Vinci</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="birth-venus">
+        <a href="./artworks/birth-venus.jpg" aria-label="维纳斯的诞生 · 大图 / Larger image"><img src="./artworks/thumbs/birth-venus.jpg" loading="lazy" decoding="async" alt="维纳斯的诞生" style="--ratio:1.5496"></a>
+        <h3>维纳斯的诞生</h3><p lang="en">The Birth of Venus</p>
+        <p class="meta">桑德罗·波提切利 · c. 1484–1486<br><span lang="en">Sandro Botticelli</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_046.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="arnolfini">
+        <a href="./artworks/arnolfini.jpg" aria-label="阿尔诺芬尼夫妇像 · 大图 / Larger image"><img src="./artworks/thumbs/arnolfini.jpg" loading="lazy" decoding="async" alt="阿尔诺芬尼夫妇像" style="--ratio:0.7289"></a>
+        <h3>阿尔诺芬尼夫妇像</h3><p lang="en">The Arnolfini Portrait</p>
+        <p class="meta">扬·凡·艾克 · 1434<br><span lang="en">Jan van Eyck</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_001.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="garden-delights">
+        <a href="./artworks/garden-delights.jpg" aria-label="人间乐园 · 大图 / Larger image"><img src="./artworks/thumbs/garden-delights.jpg" loading="lazy" decoding="async" alt="人间乐园" style="--ratio:1.7558"></a>
+        <h3>人间乐园</h3><p lang="en">The Garden of Earthly Delights</p>
+        <p class="meta">希罗尼穆斯·博斯 · c. 1490–1510<br><span lang="en">Hieronymus Bosch</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="venus-urbino">
+        <a href="./artworks/venus-urbino.jpg" aria-label="乌尔比诺的维纳斯 · 大图 / Larger image"><img src="./artworks/thumbs/venus-urbino.jpg" loading="lazy" decoding="async" alt="乌尔比诺的维纳斯" style="--ratio:1.4222"></a>
+        <h3>乌尔比诺的维纳斯</h3><p lang="en">Venus of Urbino</p>
+        <p class="meta">提香 · 1538<br><span lang="en">Titian</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="creation-adam">
+        <a href="./artworks/creation-adam.jpg" aria-label="创造亚当 · 大图 / Larger image"><img src="./artworks/thumbs/creation-adam.jpg" loading="lazy" decoding="async" alt="创造亚当" style="--ratio:1.4595"></a>
+        <h3>创造亚当</h3><p lang="en">The Creation of Adam</p>
+        <p class="meta">米开朗基罗 · c. 1512<br><span lang="en">Michelangelo</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Michelangelo_Buonarroti_-_The_Creation_of_Adam,_ceiling_(unrestored).jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="school-athens">
+        <a href="./artworks/school-athens.jpg" aria-label="雅典学院 · 大图 / Larger image"><img src="./artworks/thumbs/school-athens.jpg" loading="lazy" decoding="async" alt="雅典学院" style="--ratio:1.5311"></a>
+        <h3>雅典学院</h3><p lang="en">The School of Athens</p>
+        <p class="meta">拉斐尔 · 1509–1511<br><span lang="en">Raphael</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Raphael_School_of_Athens.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-21668">
+        <a href="./artworks/aic-21668.jpg" aria-label="夏娃 · 大图 / Larger image"><img src="./artworks/thumbs/aic-21668.jpg" loading="lazy" decoding="async" alt="夏娃" style="--ratio:0.3261121856866538"></a>
+        <h3>夏娃</h3><p lang="en">Eve</p>
+        <p class="meta">老卢卡斯·克拉纳赫 · 1533–37<br><span lang="en">Lucas Cranach the Elder</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/21668" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-59856">
+        <a href="./artworks/aic-59856.jpg" aria-label="基督受难 · 大图 / Larger image"><img src="./artworks/thumbs/aic-59856.jpg" loading="lazy" decoding="async" alt="基督受难" style="--ratio:0.6803874092009685"></a>
+        <h3>基督受难</h3><p lang="en">The Crucifixion</p>
+        <p class="meta">老卢卡斯·克拉纳赫 · 1538<br><span lang="en">Lucas Cranach the Elder</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/59856" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-111718">
+        <a href="./artworks/aic-111718.jpg" aria-label="亚当 · 大图 / Larger image"><img src="./artworks/thumbs/aic-111718.jpg" loading="lazy" decoding="async" alt="亚当" style="--ratio:0.32801556420233463"></a>
+        <h3>亚当</h3><p lang="en">Adam</p>
+        <p class="meta">老卢卡斯·克拉纳赫 · 1533–37<br><span lang="en">Lucas Cranach the Elder</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/111718" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-87760">
+        <a href="./artworks/aic-87760.jpg" aria-label="萨克森的玛格达莱娜肖像 · 大图 / Larger image"><img src="./artworks/thumbs/aic-87760.jpg" loading="lazy" decoding="async" alt="萨克森的玛格达莱娜肖像" style="--ratio:0.6701112877583466"></a>
+        <h3>萨克森的玛格达莱娜肖像</h3><p lang="en">Portrait of Magdalena of Saxony, Wife of Elector Joachim II of Brandenburg</p>
+        <p class="meta">老卢卡斯·克拉纳赫 · c. 1529<br><span lang="en">Lucas Cranach the Elder</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/87760" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-16295">
+        <a href="./artworks/aic-16295.jpg" aria-label="圣母与圣婴 · 大图 / Larger image"><img src="./artworks/thumbs/aic-16295.jpg" loading="lazy" decoding="async" alt="圣母与圣婴" style="--ratio:0.7748161764705882"></a>
+        <h3>圣母与圣婴</h3><p lang="en">Virgin and Child</p>
+        <p class="meta">汉斯·梅姆林 · c. 1485<br><span lang="en">Hans Memling</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/16295" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-79777">
+        <a href="./artworks/aic-79777.jpg" aria-label="捐赠者肖像；帕多瓦的圣安东尼 · 大图 / Larger image"><img src="./artworks/thumbs/aic-79777.jpg" loading="lazy" decoding="async" alt="捐赠者肖像；帕多瓦的圣安东尼" style="--ratio:0.8144927536231884"></a>
+        <h3>捐赠者肖像；帕多瓦的圣安东尼</h3><p lang="en">Portrait of a Donor (recto); Saint Anthony of Padua (verso)</p>
+        <p class="meta">汉斯·梅姆林 · c. 1485<br><span lang="en">Hans Memling</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/79777" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-111622">
+        <a href="./artworks/aic-111622.jpg" aria-label="基督受难 · 大图 / Larger image"><img src="./artworks/thumbs/aic-111622.jpg" loading="lazy" decoding="async" alt="基督受难" style="--ratio:0.7242268041237113"></a>
+        <h3>基督受难</h3><p lang="en">The Crucifixion</p>
+        <p class="meta">卡洛·克里韦利 · c. 1487<br><span lang="en">Carlo Crivelli</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/111622" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-10509">
+        <a href="./artworks/aic-10509.jpg" aria-label="圣海伦娜验证真十字架 · 大图 / Larger image"><img src="./artworks/thumbs/aic-10509.jpg" loading="lazy" decoding="async" alt="圣海伦娜验证真十字架" style="--ratio:2.315934065934066"></a>
+        <h3>圣海伦娜验证真十字架</h3><p lang="en">Saint Helen Testing the True Cross</p>
+        <p class="meta">丁托列托 · c. 1545<br><span lang="en">Tintoretto</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/10509" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-23972">
+        <a href="./artworks/aic-23972.jpg" aria-label="圣母、圣婴与幼年施洗者约翰 · 大图 / Larger image"><img src="./artworks/thumbs/aic-23972.jpg" loading="lazy" decoding="async" alt="圣母、圣婴与幼年施洗者约翰" style="--ratio:0.778393351800554"></a>
+        <h3>圣母、圣婴与幼年施洗者约翰</h3><p lang="en">Virgin and Child with the Young Saint John the Baptist</p>
+        <p class="meta">科雷乔 · c. 1515<br><span lang="en">Antonio da Correggio</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/23972" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-16151">
+        <a href="./artworks/aic-16151.jpg" aria-label="绅士肖像 · 大图 / Larger image"><img src="./artworks/thumbs/aic-16151.jpg" loading="lazy" decoding="async" alt="绅士肖像" style="--ratio:0.7286084701815039"></a>
+        <h3>绅士肖像</h3><p lang="en">Portrait of a Gentleman</p>
+        <p class="meta">里多尔福·吉兰达约 · c. 1505<br><span lang="en">Ridolfo Ghirlandaio</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/16151" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article></div>
+      </section><section id="era-2" style="--accent:#e29269">
+      <header><h2>巴洛克与荷兰黄金时代</h2><p lang="en">Baroque &amp; Dutch Golden Age · 14</p></header>
+      <details><summary>时期介绍 · About this period</summary>
+      <p>十七世纪的巴洛克艺术常用强烈明暗和动态构图，把观者拉入宗教故事或宫廷场景。荷兰共和国的市场则为肖像、静物、风景和家庭场景带来更多空间。留意光线如何既能制造戏剧高潮，也能让日常的一刻变得值得凝视。</p><p lang="en">Seventeenth-century Baroque artists often used sharp contrasts and animated compositions to draw viewers into religious or courtly scenes. In the Dutch Republic, a thriving market also supported portraits, still lifes, landscapes, and domestic scenes. Notice how light can heighten drama or make an ordinary moment worth looking at.</p></details>
+      <div class="artworks"><article id="pearl-earring">
+        <a href="./artworks/pearl-earring.jpg" aria-label="戴珍珠耳环的少女 · 大图 / Larger image"><img src="./artworks/thumbs/pearl-earring.jpg" loading="lazy" decoding="async" alt="戴珍珠耳环的少女" style="--ratio:0.6987"></a>
+        <h3>戴珍珠耳环的少女</h3><p lang="en">Girl with a Pearl Earring</p>
+        <p class="meta">约翰内斯·维米尔 · c. 1665<br><span lang="en">Johannes Vermeer</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_(1632-1675)_-_The_Girl_With_The_Pearl_Earring_(1665).jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="night-watch">
+        <a href="./artworks/night-watch.jpg" aria-label="夜巡 · 大图 / Larger image"><img src="./artworks/thumbs/night-watch.jpg" loading="lazy" decoding="async" alt="夜巡" style="--ratio:1.5006"></a>
+        <h3>夜巡</h3><p lang="en">The Night Watch</p>
+        <p class="meta">伦勃朗·范·莱因 · 1642<br><span lang="en">Rembrandt van Rijn</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:The_Night_Watch_-_Rembrandt_Harmenszoon_van_Rijn.png" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="las-meninas">
+        <a href="./artworks/las-meninas.jpg" aria-label="宫娥 · 大图 / Larger image"><img src="./artworks/thumbs/las-meninas.jpg" loading="lazy" decoding="async" alt="宫娥" style="--ratio:0.86"></a>
+        <h3>宫娥</h3><p lang="en">Las Meninas</p>
+        <p class="meta">迭戈·委拉斯开兹 · 1656<br><span lang="en">Diego Velázquez</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_Las_Meninas_Die_Hoffr%C3%A4ulein.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="milkmaid">
+        <a href="./artworks/milkmaid.jpg" aria-label="倒牛奶的女仆 · 大图 / Larger image"><img src="./artworks/thumbs/milkmaid.jpg" loading="lazy" decoding="async" alt="倒牛奶的女仆" style="--ratio:0.892"></a>
+        <h3>倒牛奶的女仆</h3><p lang="en">The Milkmaid</p>
+        <p class="meta">约翰内斯·维米尔 · c. 1658–1660<br><span lang="en">Johannes Vermeer</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-95998">
+        <a href="./artworks/aic-95998.jpg" aria-label="戴金链的老人 · 大图 / Larger image"><img src="./artworks/thumbs/aic-95998.jpg" loading="lazy" decoding="async" alt="戴金链的老人" style="--ratio:0.9183006535947712"></a>
+        <h3>戴金链的老人</h3><p lang="en">Old Man with a Gold Chain</p>
+        <p class="meta">伦勃朗 · 1631<br><span lang="en">Rembrandt van Rijn</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/95998" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-80084">
+        <a href="./artworks/aic-80084.jpg" aria-label="基督受难 · 大图 / Larger image"><img src="./artworks/thumbs/aic-80084.jpg" loading="lazy" decoding="async" alt="基督受难" style="--ratio:0.5669132481506388"></a>
+        <h3>基督受难</h3><p lang="en">The Crucifixion</p>
+        <p class="meta">弗朗西斯科·德·苏巴朗 · 1627<br><span lang="en">Francisco de Zurbarán</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/80084" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-120172">
+        <a href="./artworks/aic-120172.jpg" aria-label="忏悔的圣彼得 · 大图 / Larger image"><img src="./artworks/thumbs/aic-120172.jpg" loading="lazy" decoding="async" alt="忏悔的圣彼得" style="--ratio:0.7698630136986301"></a>
+        <h3>忏悔的圣彼得</h3><p lang="en">Penitent Saint Peter</p>
+        <p class="meta">胡塞佩·德·里贝拉 · c. 1630<br><span lang="en">Jusepe de Ribera</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/120172" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-561">
+        <a href="./artworks/aic-561.jpg" aria-label="家庭音乐会 · 大图 / Larger image"><img src="./artworks/thumbs/aic-561.jpg" loading="lazy" decoding="async" alt="家庭音乐会" style="--ratio:1.1627586206896552"></a>
+        <h3>家庭音乐会</h3><p lang="en">The Family Concert</p>
+        <p class="meta">扬·斯特恩 · 1666<br><span lang="en">Jan Steen</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/561" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-105945">
+        <a href="./artworks/aic-105945.jpg" aria-label="女士肖像 · 大图 / Larger image"><img src="./artworks/thumbs/aic-105945.jpg" loading="lazy" decoding="async" alt="女士肖像" style="--ratio:0.809021113243762"></a>
+        <h3>女士肖像</h3><p lang="en">Portrait of a Lady</p>
+        <p class="meta">弗兰斯·哈尔斯 · 1627<br><span lang="en">Frans Hals</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/105945" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-8953">
+        <a href="./artworks/aic-8953.jpg" aria-label="参孙被擒 · 大图 / Larger image"><img src="./artworks/thumbs/aic-8953.jpg" loading="lazy" decoding="async" alt="参孙被擒" style="--ratio:1.3192488262910798"></a>
+        <h3>参孙被擒</h3><p lang="en">The Capture of Samson</p>
+        <p class="meta">彼得·保罗·鲁本斯 · 1609–10<br><span lang="en">Peter Paul Rubens</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/8953" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-59956">
+        <a href="./artworks/aic-59956.jpg" aria-label="珀琉斯与忒提斯的婚礼 · 大图 / Larger image"><img src="./artworks/thumbs/aic-59956.jpg" loading="lazy" decoding="async" alt="珀琉斯与忒提斯的婚礼" style="--ratio:1.5935727788279772"></a>
+        <h3>珀琉斯与忒提斯的婚礼</h3><p lang="en">The Wedding of Peleus and Thetis</p>
+        <p class="meta">彼得·保罗·鲁本斯 · 1636<br><span lang="en">Peter Paul Rubens</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/59956" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-60755">
+        <a href="./artworks/aic-60755.jpg" aria-label="埃格蒙德城堡废墟风景 · 大图 / Larger image"><img src="./artworks/thumbs/aic-60755.jpg" loading="lazy" decoding="async" alt="埃格蒙德城堡废墟风景" style="--ratio:1.3069767441860465"></a>
+        <h3>埃格蒙德城堡废墟风景</h3><p lang="en">Landscape with the Ruins of the Castle of Egmond</p>
+        <p class="meta">雅各布·范·鲁伊斯达尔 · 1650–55<br><span lang="en">Jacob van Ruisdael</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/60755" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-111059">
+        <a href="./artworks/aic-111059.jpg" aria-label="瓷碗中的鲜花与水果 · 大图 / Larger image"><img src="./artworks/thumbs/aic-111059.jpg" loading="lazy" decoding="async" alt="瓷碗中的鲜花与水果" style="--ratio:1.3233908948194661"></a>
+        <h3>瓷碗中的鲜花与水果</h3><p lang="en">Flowers and Fruit in a Porcelain Bowl</p>
+        <p class="meta">胡安·德·苏巴朗 · c. 1645<br><span lang="en">Juan de Zurbarán</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/111059" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-866">
+        <a href="./artworks/aic-866.jpg" aria-label="海伦娜·特龙佩尔·杜布瓦肖像 · 大图 / Larger image"><img src="./artworks/thumbs/aic-866.jpg" loading="lazy" decoding="async" alt="海伦娜·特龙佩尔·杜布瓦肖像" style="--ratio:0.8176527643064986"></a>
+        <h3>海伦娜·特龙佩尔·杜布瓦肖像</h3><p lang="en">Helena Tromper Du Bois</p>
+        <p class="meta">安东尼·凡·戴克 · c. 1631<br><span lang="en">Anthony van Dyck</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/866" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article></div>
+      </section><section id="era-3" style="--accent:#cda4ed">
+      <header><h2>浪漫主义与现实主义</h2><p lang="en">Romanticism &amp; Realism · 15</p></header>
+      <details><summary>时期介绍 · About this period</summary>
+      <p>十九世纪的浪漫主义常借风暴、荒野与历史事件表现个人感受和自然的崇高。世纪中叶的现实主义转向劳动、乡村与当代日常，把此前少受重视的生活搬进大型画作。两者对人物尺度和风景的处理，透露出它们分别希望观众关注什么。</p><p lang="en">Romantic painters turned to storms, wilderness, and history to evoke subjective experience and the sublime. Mid-century Realists gave labor, rural life, and contemporary subjects a place on ambitious canvases. Compare the scale of figures and the treatment of landscape to see where each approach directs your attention.</p></details>
+      <div class="artworks"><article id="liberty">
+        <a href="./artworks/liberty.jpg" aria-label="自由引导人民 · 大图 / Larger image"><img src="./artworks/thumbs/liberty.jpg" loading="lazy" decoding="async" alt="自由引导人民" style="--ratio:1.2636"></a>
+        <h3>自由引导人民</h3><p lang="en">Liberty Leading the People</p>
+        <p class="meta">欧仁·德拉克洛瓦 · 1830<br><span lang="en">Eugène Delacroix</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="wanderer">
+        <a href="./artworks/wanderer.jpg" aria-label="雾海上的旅人 · 大图 / Larger image"><img src="./artworks/thumbs/wanderer.jpg" loading="lazy" decoding="async" alt="雾海上的旅人" style="--ratio:0.781"></a>
+        <h3>雾海上的旅人</h3><p lang="en">Wanderer above the Sea of Fog</p>
+        <p class="meta">卡斯帕·大卫·弗里德里希 · c. 1818<br><span lang="en">Caspar David Friedrich</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="whistlers-mother">
+        <a href="./artworks/whistlers-mother.jpg" aria-label="灰与黑的排列第一号 · 大图 / Larger image"><img src="./artworks/thumbs/whistlers-mother.jpg" loading="lazy" decoding="async" alt="灰与黑的排列第一号" style="--ratio:1.199"></a>
+        <h3>灰与黑的排列第一号</h3><p lang="en">Arrangement in Grey and Black No. 1</p>
+        <p class="meta">詹姆斯·麦克尼尔·惠斯勒 · 1871<br><span lang="en">James McNeill Whistler</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Whistler_Portrait_of_his_Mother.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="fighting-temeraire">
+        <a href="./artworks/fighting-temeraire.jpg" aria-label="战舰无畏号 · 大图 / Larger image"><img src="./artworks/thumbs/fighting-temeraire.jpg" loading="lazy" decoding="async" alt="战舰无畏号" style="--ratio:1.3474"></a>
+        <h3>战舰无畏号</h3><p lang="en">The Fighting Temeraire</p>
+        <p class="meta">约瑟夫·马洛德·威廉·透纳 · 1839<br><span lang="en">J. M. W. Turner</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Turner,_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_Berth_to_be_broken.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="olympia">
+        <a href="./artworks/olympia.jpg" aria-label="奥林匹亚 · 大图 / Larger image"><img src="./artworks/thumbs/olympia.jpg" loading="lazy" decoding="async" alt="奥林匹亚" style="--ratio:1.4579"></a>
+        <h3>奥林匹亚</h3><p lang="en">Olympia</p>
+        <p class="meta">爱德华·马奈 · 1863<br><span lang="en">Édouard Manet</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Olympia,_1863.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-109938">
+        <a href="./artworks/aic-109938.jpg" aria-label="奥斯塔山谷：暴雪、雪崩与雷暴 · 大图 / Larger image"><img src="./artworks/thumbs/aic-109938.jpg" loading="lazy" decoding="async" alt="奥斯塔山谷：暴雪、雪崩与雷暴" style="--ratio:1.3402225755166932"></a>
+        <h3>奥斯塔山谷：暴雪、雪崩与雷暴</h3><p lang="en">Valley of Aosta: Snowstorm, Avalanche, and Thunderstorm</p>
+        <p class="meta">约瑟夫·马洛德·威廉·透纳 · 1836–37<br><span lang="en">Joseph Mallord William Turner</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/109938" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-81505">
+        <a href="./artworks/aic-81505.jpg" aria-label="猎狮 · 大图 / Larger image"><img src="./artworks/thumbs/aic-81505.jpg" loading="lazy" decoding="async" alt="猎狮" style="--ratio:1.2850609756097562"></a>
+        <h3>猎狮</h3><p lang="en">Lion Hunt</p>
+        <p class="meta">欧仁·德拉克洛瓦 · 1860–61<br><span lang="en">Eugène Delacroix</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/81505" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-110663">
+        <a href="./artworks/aic-110663.jpg" aria-label="异教徒与哈桑的决斗 · 大图 / Larger image"><img src="./artworks/thumbs/aic-110663.jpg" loading="lazy" decoding="async" alt="异教徒与哈桑的决斗" style="--ratio:1.2306569343065694"></a>
+        <h3>异教徒与哈桑的决斗</h3><p lang="en">The Combat of the Giaour and Hassan</p>
+        <p class="meta">欧仁·德拉克洛瓦 · 1826<br><span lang="en">Eugène Delacroix</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/110663" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-4758">
+        <a href="./artworks/aic-4758.jpg" aria-label="斯托克拜奈兰 · 大图 / Larger image"><img src="./artworks/thumbs/aic-4758.jpg" loading="lazy" decoding="async" alt="斯托克拜奈兰" style="--ratio:1.3596774193548387"></a>
+        <h3>斯托克拜奈兰</h3><p lang="en">Stoke-by-Nayland</p>
+        <p class="meta">约翰·康斯特布尔 · 1836<br><span lang="en">John Constable</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/4758" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-49651">
+        <a href="./artworks/aic-49651.jpg" aria-label="有村舍的风景 · 大图 / Larger image"><img src="./artworks/thumbs/aic-49651.jpg" loading="lazy" decoding="async" alt="有村舍的风景" style="--ratio:2.0215827338129495"></a>
+        <h3>有村舍的风景</h3><p lang="en">Landscape with Cottages</p>
+        <p class="meta">约翰·康斯特布尔 · 1809–10<br><span lang="en">John Constable</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/49651" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-27027">
+        <a href="./artworks/aic-27027.jpg" aria-label="奥特皮耶尔的岩石 · 大图 / Larger image"><img src="./artworks/thumbs/aic-27027.jpg" loading="lazy" decoding="async" alt="奥特皮耶尔的岩石" style="--ratio:1.2470414201183433"></a>
+        <h3>奥特皮耶尔的岩石</h3><p lang="en">The Rock of Hautepierre</p>
+        <p class="meta">古斯塔夫·库尔贝 · c. 1869<br><span lang="en">Gustave Courbet</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/27027" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-111648">
+        <a href="./artworks/aic-111648.jpg" aria-label="农民带回在田野出生的小牛 · 大图 / Larger image"><img src="./artworks/thumbs/aic-111648.jpg" loading="lazy" decoding="async" alt="农民带回在田野出生的小牛" style="--ratio:1.2544642857142858"></a>
+        <h3>农民带回在田野出生的小牛</h3><p lang="en">Peasants Bringing Home a Calf Born in the Fields</p>
+        <p class="meta">让-弗朗索瓦·米勒 · 1864<br><span lang="en">Jean François Millet</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/111648" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-6002">
+        <a href="./artworks/aic-6002.jpg" aria-label="版画收藏家 · 大图 / Larger image"><img src="./artworks/thumbs/aic-6002.jpg" loading="lazy" decoding="async" alt="版画收藏家" style="--ratio:0.7486678507992895"></a>
+        <h3>版画收藏家</h3><p lang="en">The Print Collector</p>
+        <p class="meta">奥诺雷·杜米埃 · c. 1860<br><span lang="en">Honoré-Victorin Daumier</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/6002" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-81512">
+        <a href="./artworks/aic-81512.jpg" aria-label="被打断的阅读 · 大图 / Larger image"><img src="./artworks/thumbs/aic-81512.jpg" loading="lazy" decoding="async" alt="被打断的阅读" style="--ratio:0.7036727879799666"></a>
+        <h3>被打断的阅读</h3><p lang="en">Interrupted Reading</p>
+        <p class="meta">让-巴蒂斯特-卡米耶·柯罗 · c. 1870<br><span lang="en">Jean Baptiste Camille Corot</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/81512" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-90048">
+        <a href="./artworks/aic-90048.jpg" aria-label="远眺尼亚加拉瀑布 · 大图 / Larger image"><img src="./artworks/thumbs/aic-90048.jpg" loading="lazy" decoding="async" alt="远眺尼亚加拉瀑布" style="--ratio:1.2909647779479325"></a>
+        <h3>远眺尼亚加拉瀑布</h3><p lang="en">Distant View of Niagara Falls</p>
+        <p class="meta">托马斯·科尔 · 1830<br><span lang="en">Thomas Cole</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/90048" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article></div>
+      </section><section id="era-4" style="--accent:#88cfe6">
+      <header><h2>江户时代 · 浮世绘</h2><p lang="en">Edo Period · Ukiyo-e · 11</p></header>
+      <details><summary>时期介绍 · About this period</summary>
+      <p>江户时代的浮世绘通过绘师、刻工与印工合作，把都市风尚、歌舞伎和旅行名胜带入大众生活。多色木版印刷让清晰轮廓与平涂色块并存。试着比较北斋与广重如何处理天气、水面和远近关系。</p><p lang="en">In Edo-period Japan, designers, block carvers, and printers collaborated to bring urban fashions, kabuki, and famous views to a wide audience. Multicolor woodblock printing favored crisp outlines and flat areas of color. Compare how Hokusai and Hiroshige handle weather, water, and distance.</p></details>
+      <div class="artworks"><article id="great-wave">
+        <a href="./artworks/great-wave.jpg" aria-label="神奈川冲浪里 · 大图 / Larger image"><img src="./artworks/thumbs/great-wave.jpg" loading="lazy" decoding="async" alt="神奈川冲浪里" style="--ratio:1.49"></a>
+        <h3>神奈川冲浪里</h3><p lang="en">The Great Wave off Kanagawa</p>
+        <p class="meta">葛饰北斋 · c. 1831<br><span lang="en">Katsushika Hokusai</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-21720">
+        <a href="./artworks/aic-21720.jpg" aria-label="雪松上的鹤 · 大图 / Larger image"><img src="./artworks/thumbs/aic-21720.jpg" loading="lazy" decoding="async" alt="雪松上的鹤" style="--ratio:0.45965103598691387"></a>
+        <h3>雪松上的鹤</h3><p lang="en">Cranes on snow-covered pine</p>
+        <p class="meta">葛饰北斋 · c. 1834<br><span lang="en">Katsushika Hokusai</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/21720" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-87008">
+        <a href="./artworks/aic-87008.jpg" aria-label="山下白雨 · 大图 / Larger image"><img src="./artworks/thumbs/aic-87008.jpg" loading="lazy" decoding="async" alt="山下白雨" style="--ratio:1.4459691252144082"></a>
+        <h3>山下白雨</h3><p lang="en">Shower Below the Summit (Sanka hakuu), from the series &quot;Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)&quot;</p>
+        <p class="meta">葛饰北斋 · c. 1830/33<br><span lang="en">Katsushika Hokusai</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/87008" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-13405">
+        <a href="./artworks/aic-13405.jpg" aria-label="金鱼 · 大图 / Larger image"><img src="./artworks/thumbs/aic-13405.jpg" loading="lazy" decoding="async" alt="金鱼" style="--ratio:0.6943986820428336"></a>
+        <h3>金鱼</h3><p lang="en">Goldfish, from the series &quot;Elegant Comparison of Little Treasures (Furyu kodakara awase)&quot;</p>
+        <p class="meta">喜多川歌麿 · c. 1802<br><span lang="en">Kitagawa Utamaro</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/13405" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-18765">
+        <a href="./artworks/aic-18765.jpg" aria-label="扮演江户兵卫的三代目大谷鬼次 · 大图 / Larger image"><img src="./artworks/thumbs/aic-18765.jpg" loading="lazy" decoding="async" alt="扮演江户兵卫的三代目大谷鬼次" style="--ratio:0.6701112877583466"></a>
+        <h3>扮演江户兵卫的三代目大谷鬼次</h3><p lang="en">The actor Otani Oniji III as Edobei</p>
+        <p class="meta">东洲斋写乐 · 1794<br><span lang="en">Tōshūsai Sharaku</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/18765" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-4371">
+        <a href="./artworks/aic-4371.jpg" aria-label="滨松 · 大图 / Larger image"><img src="./artworks/thumbs/aic-4371.jpg" loading="lazy" decoding="async" alt="滨松" style="--ratio:1.3423566878980893"></a>
+        <h3>滨松</h3><p lang="en">Hamamatsu, from the series &quot;Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),&quot; also known as the Tokaido with Poem (Kyoka iri Tokaido)</p>
+        <p class="meta">歌川广重 · c. 1837/42<br><span lang="en">Utagawa Hiroshige</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/4371" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-4368">
+        <a href="./artworks/aic-4368.jpg" aria-label="见附：渡过天龙川的渡船 · 大图 / Larger image"><img src="./artworks/thumbs/aic-4368.jpg" loading="lazy" decoding="async" alt="见附：渡过天龙川的渡船" style="--ratio:1.3402225755166932"></a>
+        <h3>见附：渡过天龙川的渡船</h3><p lang="en">Mitsuke: Ferries Crossing the Tenryu River (Mitsuke, Tenryugawa funawatashi), from the series &quot;Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),&quot; also known as the Tokaido with Poem (Kyoka iri Tokaido)</p>
+        <p class="meta">歌川广重 · c. 1837/42<br><span lang="en">Utagawa Hiroshige</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/4368" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-10926">
+        <a href="./artworks/aic-10926.jpg" aria-label="三岛：朝雾 · 大图 / Larger image"><img src="./artworks/thumbs/aic-10926.jpg" loading="lazy" decoding="async" alt="三岛：朝雾" style="--ratio:1.5611111111111111"></a>
+        <h3>三岛：朝雾</h3><p lang="en">Mishima: Morning Mist (Mishima, asagiri), from the series &quot;Fifty-three Stations of the Tokaido Road (Tokaido gojusan tsugi no uchi),&quot; also known as the Hoeido Tokaido</p>
+        <p class="meta">歌川广重 · c. 1833/34<br><span lang="en">Utagawa Hiroshige</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/10926" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-22935">
+        <a href="./artworks/aic-22935.jpg" aria-label="雪中伞下美人 · 大图 / Larger image"><img src="./artworks/thumbs/aic-22935.jpg" loading="lazy" decoding="async" alt="雪中伞下美人" style="--ratio:0.20931449502878074"></a>
+        <h3>雪中伞下美人</h3><p lang="en">Beauty Under an Umbrella in the Snow</p>
+        <p class="meta">铃木春信 · c. 1770<br><span lang="en">Suzuki Harunobu</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/22935" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-22573">
+        <a href="./artworks/aic-22573.jpg" aria-label="贵妇与三位侍从 · 大图 / Larger image"><img src="./artworks/thumbs/aic-22573.jpg" loading="lazy" decoding="async" alt="贵妇与三位侍从" style="--ratio:0.6892886345053147"></a>
+        <h3>贵妇与三位侍从</h3><p lang="en">A Lady with Three Servants, from the series &quot;A Brocade of Eastern Manners (Fuzoku Azuma no nishiki)&quot;</p>
+        <p class="meta">鸟居清长 · c. 1783/84<br><span lang="en">Torii Kiyonaga</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/22573" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-13095">
+        <a href="./artworks/aic-13095.jpg" aria-label="浅草今户 · 大图 / Larger image"><img src="./artworks/thumbs/aic-13095.jpg" loading="lazy" decoding="async" alt="浅草今户" style="--ratio:1.4312393887945671"></a>
+        <h3>浅草今户</h3><p lang="en">Asakusa Imado, from the series &quot;Famous Places in the Eastern Capital (Toto Meisho)&quot;</p>
+        <p class="meta">歌川国芳 · c. 1832/33<br><span lang="en">Utagawa Kuniyoshi</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/13095" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article></div>
+      </section><section id="era-5" style="--accent:#8ddbc2">
+      <header><h2>印象派及其之后</h2><p lang="en">Impressionism &amp; After · 17</p></header>
+      <details><summary>时期介绍 · About this period</summary>
+      <p>印象派常将短促的笔触并置，捕捉户外光线和现代生活的瞬息变化。之后，修拉研究色点的视觉混合，塞尚用色块建构形体，梵高则让色彩和笔触传达感受。沿着这团星云看下去，同一种对颜色的关注会走向不同的方向。</p><p lang="en">Impressionists juxtaposed broken brushstrokes to capture changing light and fleeting scenes of modern life. Seurat later explored the optical mixing of dots, Cézanne built form through color, and Van Gogh used color and brushwork expressively. Follow the nebula to see how an interest in color led in different directions.</p></details>
+      <div class="artworks"><article id="starry-night">
+        <a href="./artworks/starry-night.jpg" aria-label="星月夜 · 大图 / Larger image"><img src="./artworks/thumbs/starry-night.jpg" loading="lazy" decoding="async" alt="星月夜" style="--ratio:1.2524"></a>
+        <h3>星月夜</h3><p lang="en">The Starry Night</p>
+        <p class="meta">文森特·梵高 · 1889<br><span lang="en">Vincent van Gogh</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:VanGogh-starry_night.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="sunflowers">
+        <a href="./artworks/sunflowers.jpg" aria-label="向日葵 · 大图 / Larger image"><img src="./artworks/thumbs/sunflowers.jpg" loading="lazy" decoding="async" alt="向日葵" style="--ratio:0.7926"></a>
+        <h3>向日葵</h3><p lang="en">Sunflowers</p>
+        <p class="meta">文森特·梵高 · 1888<br><span lang="en">Vincent van Gogh</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="water-lilies">
+        <a href="./artworks/water-lilies.jpg" aria-label="睡莲 · 大图 / Larger image"><img src="./artworks/thumbs/water-lilies.jpg" loading="lazy" decoding="async" alt="睡莲" style="--ratio:2.1513"></a>
+        <h3>睡莲</h3><p lang="en">Water Lilies</p>
+        <p class="meta">克洛德·莫奈 · 1916<br><span lang="en">Claude Monet</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Claude_Monet_044.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="impression-sunrise">
+        <a href="./artworks/impression-sunrise.jpg" aria-label="印象·日出 · 大图 / Larger image"><img src="./artworks/thumbs/impression-sunrise.jpg" loading="lazy" decoding="async" alt="印象·日出" style="--ratio:1.3007"></a>
+        <h3>印象·日出</h3><p lang="en">Impression, Sunrise</p>
+        <p class="meta">克洛德·莫奈 · 1872<br><span lang="en">Claude Monet</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Claude_Monet,_Impression,_soleil_levant,_1872.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="grande-jatte">
+        <a href="./artworks/grande-jatte.jpg" aria-label="大碗岛的星期日下午 · 大图 / Larger image"><img src="./artworks/thumbs/grande-jatte.jpg" loading="lazy" decoding="async" alt="大碗岛的星期日下午" style="--ratio:1.49"></a>
+        <h3>大碗岛的星期日下午</h3><p lang="en">A Sunday on La Grande Jatte</p>
+        <p class="meta">乔治·修拉 · 1884–1886<br><span lang="en">Georges Seurat</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_Un_dimanche_apr%C3%A8s-midi_%C3%A0_l%27%C3%AEle_de_la_Grande_Jatte.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="bal-du-moulin">
+        <a href="./artworks/bal-du-moulin.jpg" aria-label="煎饼磨坊的舞会 · 大图 / Larger image"><img src="./artworks/thumbs/bal-du-moulin.jpg" loading="lazy" decoding="async" alt="煎饼磨坊的舞会" style="--ratio:1.3417"></a>
+        <h3>煎饼磨坊的舞会</h3><p lang="en">Dance at Le Moulin de la Galette</p>
+        <p class="meta">皮埃尔-奥古斯特·雷诺阿 · 1876<br><span lang="en">Pierre-Auguste Renoir</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir,_Le_Moulin_de_la_Galette.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="bedroom-arles">
+        <a href="./artworks/bedroom-arles.jpg" aria-label="卧室 · 大图 / Larger image"><img src="./artworks/thumbs/bedroom-arles.jpg" loading="lazy" decoding="async" alt="卧室" style="--ratio:1.2813"></a>
+        <h3>卧室</h3><p lang="en">The Bedroom</p>
+        <p class="meta">文森特·梵高 · 1889<br><span lang="en">Vincent van Gogh</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Bedroom_-_Google_Art_Project.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-16571">
+        <a href="./artworks/aic-16571.jpg" aria-label="诺曼底列车抵达圣拉扎尔车站 · 大图 / Larger image"><img src="./artworks/thumbs/aic-16571.jpg" loading="lazy" decoding="async" alt="诺曼底列车抵达圣拉扎尔车站" style="--ratio:1.3338607594936709"></a>
+        <h3>诺曼底列车抵达圣拉扎尔车站</h3><p lang="en">Arrival of the Normandy Train, Gare Saint-Lazare</p>
+        <p class="meta">克洛德·莫奈 · 1877<br><span lang="en">Claude Monet</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/16571" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-64818">
+        <a href="./artworks/aic-64818.jpg" aria-label="麦垛（夏末） · 大图 / Larger image"><img src="./artworks/thumbs/aic-64818.jpg" loading="lazy" decoding="async" alt="麦垛（夏末）" style="--ratio:1.6927710843373494"></a>
+        <h3>麦垛（夏末）</h3><p lang="en">Stacks of Wheat (End of Summer)</p>
+        <p class="meta">克洛德·莫奈 · 1890–91<br><span lang="en">Claude Monet</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/64818" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-14572">
+        <a href="./artworks/aic-14572.jpg" aria-label="女帽店 · 大图 / Larger image"><img src="./artworks/thumbs/aic-14572.jpg" loading="lazy" decoding="async" alt="女帽店" style="--ratio:1.1019607843137256"></a>
+        <h3>女帽店</h3><p lang="en">The Millinery Shop</p>
+        <p class="meta">埃德加·德加 · 1879-86<br><span lang="en">Hilaire Germain Edgar Degas</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/14572" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-14655">
+        <a href="./artworks/aic-14655.jpg" aria-label="两姐妹（在露台上） · 大图 / Larger image"><img src="./artworks/thumbs/aic-14655.jpg" loading="lazy" decoding="async" alt="两姐妹（在露台上）" style="--ratio:0.8059273422562141"></a>
+        <h3>两姐妹（在露台上）</h3><p lang="en">Two Sisters (On the Terrace)</p>
+        <p class="meta">皮埃尔-奥古斯特·雷诺阿 · 1881<br><span lang="en">Pierre-Auguste Renoir</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/14655" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-81551">
+        <a href="./artworks/aic-81551.jpg" aria-label="巴黎勒阿弗尔广场 · 大图 / Larger image"><img src="./artworks/thumbs/aic-81551.jpg" loading="lazy" decoding="async" alt="巴黎勒阿弗尔广场" style="--ratio:1.2270742358078603"></a>
+        <h3>巴黎勒阿弗尔广场</h3><p lang="en">The Place du Havre, Paris</p>
+        <p class="meta">卡米耶·毕沙罗 · 1893<br><span lang="en">Camille Pissarro</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/81551" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-111442">
+        <a href="./artworks/aic-111442.jpg" aria-label="孩子的洗澡时间 · 大图 / Larger image"><img src="./artworks/thumbs/aic-111442.jpg" loading="lazy" decoding="async" alt="孩子的洗澡时间" style="--ratio:0.6591086786551994"></a>
+        <h3>孩子的洗澡时间</h3><p lang="en">The Child&#39;s Bath</p>
+        <p class="meta">玛丽·卡萨特 · 1893<br><span lang="en">Mary Cassatt</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/111442" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-111436">
+        <a href="./artworks/aic-111436.jpg" aria-label="一篮苹果 · 大图 / Larger image"><img src="./artworks/thumbs/aic-111436.jpg" loading="lazy" decoding="async" alt="一篮苹果" style="--ratio:1.2526002971768202"></a>
+        <h3>一篮苹果</h3><p lang="en">The Basket of Apples</p>
+        <p class="meta">保罗·塞尚 · c. 1893<br><span lang="en">Paul Cezanne</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/111436" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-11723">
+        <a href="./artworks/aic-11723.jpg" aria-label="梳妆的女子 · 大图 / Larger image"><img src="./artworks/thumbs/aic-11723.jpg" loading="lazy" decoding="async" alt="梳妆的女子" style="--ratio:1.3359746434231379"></a>
+        <h3>梳妆的女子</h3><p lang="en">Woman at Her Toilette</p>
+        <p class="meta">贝尔特·莫里索 · 1875–80<br><span lang="en">Berthe Morisot</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/11723" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-80607">
+        <a href="./artworks/aic-80607.jpg" aria-label="自画像 · 大图 / Larger image"><img src="./artworks/thumbs/aic-80607.jpg" loading="lazy" decoding="async" alt="自画像" style="--ratio:0.7849162011173184"></a>
+        <h3>自画像</h3><p lang="en">Self-Portrait</p>
+        <p class="meta">文森特·梵高 · 1887<br><span lang="en">Vincent van Gogh</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/80607" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-122130">
+        <a href="./artworks/aic-122130.jpg" aria-label="莱桑德利，阿瓦尔山坡 · 大图 / Larger image"><img src="./artworks/thumbs/aic-122130.jpg" loading="lazy" decoding="async" alt="莱桑德利，阿瓦尔山坡" style="--ratio:1.52994555353902"></a>
+        <h3>莱桑德利，阿瓦尔山坡</h3><p lang="en">Les Andelys, Côte d&#39;Aval</p>
+        <p class="meta">保罗·西涅克 · 1886<br><span lang="en">Paul Signac</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/122130" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article></div>
+      </section><section id="era-6" style="--accent:#e796bf">
+      <header><h2>世纪之交的先锋艺术</h2><p lang="en">Turn-of-the-Century Avant-Garde · 12</p></header>
+      <details><summary>时期介绍 · About this period</summary>
+      <p>十九世纪末到二十世纪初，一些艺术家以象征、装饰与变形表达梦境、欲望和焦虑。在维也纳，分离派让绘画与设计相互渗透；表现主义者则常用不自然的色彩和紧张的线条放大情绪。比较这些作品如何改变我们对人物与风景的感受。</p><p lang="en">Around the turn of the century, artists used symbolism, ornament, and distortion to evoke dreams, desire, and anxiety. The Vienna Secession brought painting and design closer together, while Expressionists heightened feeling through unexpected colors and strained lines. Compare how these choices change the way you experience a figure or landscape.</p></details>
+      <div class="artworks"><article id="the-kiss">
+        <a href="./artworks/the-kiss.jpg" aria-label="吻 · 大图 / Larger image"><img src="./artworks/thumbs/the-kiss.jpg" loading="lazy" decoding="async" alt="吻" style="--ratio:0.75"></a>
+        <h3>吻</h3><p lang="en">The Kiss</p>
+        <p class="meta">古斯塔夫·克里姆特 · 1907–1908<br><span lang="en">Gustav Klimt</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:The_Kiss_by_Gustav_Klimt.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="the-scream">
+        <a href="./artworks/the-scream.jpg" aria-label="呐喊 · 大图 / Larger image"><img src="./artworks/thumbs/the-scream.jpg" loading="lazy" decoding="async" alt="呐喊" style="--ratio:0.8086"></a>
+        <h3>呐喊</h3><p lang="en">The Scream</p>
+        <p class="meta">爱德华·蒙克 · 1893<br><span lang="en">Edvard Munch</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-154235">
+        <a href="./artworks/aic-154235.jpg" aria-label="窗边的少女 · 大图 / Larger image"><img src="./artworks/thumbs/aic-154235.jpg" loading="lazy" decoding="async" alt="窗边的少女" style="--ratio:0.6765650080256822"></a>
+        <h3>窗边的少女</h3><p lang="en">The Girl by the Window</p>
+        <p class="meta">爱德华·蒙克 · 1893<br><span lang="en">Edvard Munch</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/154235" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-9021">
+        <a href="./artworks/aic-9021.jpg" aria-label="着魔的磨坊 · 大图 / Larger image"><img src="./artworks/thumbs/aic-9021.jpg" loading="lazy" decoding="async" alt="着魔的磨坊" style="--ratio:0.690983606557377"></a>
+        <h3>着魔的磨坊</h3><p lang="en">The Bewitched Mill</p>
+        <p class="meta">弗朗茨·马尔克 · 1913<br><span lang="en">Franz Marc</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/9021" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-8991">
+        <a href="./artworks/aic-8991.jpg" aria-label="即兴第30号（大炮） · 大图 / Larger image"><img src="./artworks/thumbs/aic-8991.jpg" loading="lazy" decoding="async" alt="即兴第30号（大炮）" style="--ratio:0.9952774498229043"></a>
+        <h3>即兴第30号（大炮）</h3><p lang="en">Improvisation No. 30 (Cannons)</p>
+        <p class="meta">瓦西里·康定斯基 · 1913<br><span lang="en">Vasily Kandinsky</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/8991" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-8980">
+        <a href="./artworks/aic-8980.jpg" aria-label="有两棵杨树的风景 · 大图 / Larger image"><img src="./artworks/thumbs/aic-8980.jpg" loading="lazy" decoding="async" alt="有两棵杨树的风景" style="--ratio:1.269578313253012"></a>
+        <h3>有两棵杨树的风景</h3><p lang="en">Landscape with Two Poplars</p>
+        <p class="meta">瓦西里·康定斯基 · 1912<br><span lang="en">Vasily Kandinsky</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/8980" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-8987">
+        <a href="./artworks/aic-8987.jpg" aria-label="绿色中心的画 · 大图 / Larger image"><img src="./artworks/thumbs/aic-8987.jpg" loading="lazy" decoding="async" alt="绿色中心的画" style="--ratio:1.0738853503184713"></a>
+        <h3>绿色中心的画</h3><p lang="en">Painting with Green Center</p>
+        <p class="meta">瓦西里·康定斯基 · 1913<br><span lang="en">Vasily Kandinsky</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/8987" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-8983">
+        <a href="./artworks/aic-8983.jpg" aria-label="有三驾马车的画 · 大图 / Larger image"><img src="./artworks/thumbs/aic-8983.jpg" loading="lazy" decoding="async" alt="有三驾马车的画" style="--ratio:1.3618739903069468"></a>
+        <h3>有三驾马车的画</h3><p lang="en">Painting with Troika</p>
+        <p class="meta">瓦西里·康定斯基 · January 18, 1911<br><span lang="en">Vasily Kandinsky</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/8983" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-110982">
+        <a href="./artworks/aic-110982.jpg" aria-label="花卉静物 · 大图 / Larger image"><img src="./artworks/thumbs/aic-110982.jpg" loading="lazy" decoding="async" alt="花卉静物" style="--ratio:0.6842532467532467"></a>
+        <h3>花卉静物</h3><p lang="en">Still Life with Flowers</p>
+        <p class="meta">奥迪隆·雷东 · 1905<br><span lang="en">Odilon Redon</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/110982" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-61128">
+        <a href="./artworks/aic-61128.jpg" aria-label="在红磨坊 · 大图 / Larger image"><img src="./artworks/thumbs/aic-61128.jpg" loading="lazy" decoding="async" alt="在红磨坊" style="--ratio:1.1453804347826086"></a>
+        <h3>在红磨坊</h3><p lang="en">At the Moulin Rouge</p>
+        <p class="meta">亨利·德·图卢兹-洛特雷克 · 1892–95<br><span lang="en">Henri de Toulouse-Lautrec</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/61128" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-16146">
+        <a href="./artworks/aic-16146.jpg" aria-label="女骑手（在费尔南多马戏团） · 大图 / Larger image"><img src="./artworks/thumbs/aic-16146.jpg" loading="lazy" decoding="async" alt="女骑手（在费尔南多马戏团）" style="--ratio:1.590566037735849"></a>
+        <h3>女骑手（在费尔南多马戏团）</h3><p lang="en">Equestrienne (At the Cirque Fernando)</p>
+        <p class="meta">亨利·德·图卢兹-洛特雷克 · 1887–88<br><span lang="en">Henri de Toulouse-Lautrec</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/16146" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-14664">
+        <a href="./artworks/aic-14664.jpg" aria-label="煎饼磨坊 · 大图 / Larger image"><img src="./artworks/thumbs/aic-14664.jpg" loading="lazy" decoding="async" alt="煎饼磨坊" style="--ratio:1.1361185983827493"></a>
+        <h3>煎饼磨坊</h3><p lang="en">Moulin de la Galette</p>
+        <p class="meta">亨利·德·图卢兹-洛特雷克 · 1889<br><span lang="en">Henri de Toulouse-Lautrec</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/14664" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article></div>
+      </section><section id="era-7" style="--accent:#a4b9ff">
+      <header><h2>二十世纪的绘画</h2><p lang="en">Twentieth-Century Painting · 13</p></header>
+      <details><summary>时期介绍 · About this period</summary>
+      <p>二十世纪前半叶的绘画有多种并行路径。蒙德里安从风景转向线条和几何色块，哈特利用简化的形状改写地方风景，霍珀则通过窗户和街道观察城市生活。可以从一个问题开始看：每位画家保留了哪些现实细节，又主动舍弃了什么？</p><p lang="en">Early twentieth-century painting took several paths at once. Mondrian moved from landscapes to lines and geometric color, Hartley simplified the shapes of places he knew, and Hopper observed city life through windows and streets. Ask which details each painter kept and which they deliberately left out.</p></details>
+      <div class="artworks"><article id="american-gothic">
+        <a href="./artworks/american-gothic.jpg" aria-label="美国哥特式 · 大图 / Larger image"><img src="./artworks/thumbs/american-gothic.jpg" loading="lazy" decoding="async" alt="美国哥特式" style="--ratio:0.8322"></a>
+        <h3>美国哥特式</h3><p lang="en">American Gothic</p>
+        <p class="meta">格兰特·伍德 · 1930<br><span lang="en">Grant Wood</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Grant_DeVolson_Wood_-_American_Gothic.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="red-blue-yellow">
+        <a href="./artworks/red-blue-yellow.jpg" aria-label="红、蓝、黄构成 · 大图 / Larger image"><img src="./artworks/thumbs/red-blue-yellow.jpg" loading="lazy" decoding="async" alt="红、蓝、黄构成" style="--ratio:0.9861"></a>
+        <h3>红、蓝、黄构成</h3><p lang="en">Composition with Red, Blue and Yellow</p>
+        <p class="meta">皮特·蒙德里安 · 1930<br><span lang="en">Piet Mondrian</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="nighthawks">
+        <a href="./artworks/nighthawks.jpg" aria-label="夜游者 · 大图 / Larger image"><img src="./artworks/thumbs/nighthawks.jpg" loading="lazy" decoding="async" alt="夜游者" style="--ratio:1.8338"></a>
+        <h3>夜游者</h3><p lang="en">Nighthawks</p>
+        <p class="meta">爱德华·霍珀 · 1942<br><span lang="en">Edward Hopper</span></p>
+        <a class="meta" href="https://commons.wikimedia.org/wiki/File:Nighthawks_by_Edward_Hopper_1942.jpg" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-144467">
+        <a href="./artworks/aic-144467.jpg" aria-label="杜伊芬德雷赫特附近的农庄 · 大图 / Larger image"><img src="./artworks/thumbs/aic-144467.jpg" loading="lazy" decoding="async" alt="杜伊芬德雷赫特附近的农庄" style="--ratio:1.2600896860986548"></a>
+        <h3>杜伊芬德雷赫特附近的农庄</h3><p lang="en">Farm near Duivendrecht</p>
+        <p class="meta">皮特·蒙德里安 · c. 1916<br><span lang="en">Piet Mondrian</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/144467" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-65916">
+        <a href="./artworks/aic-65916.jpg" aria-label="运动 · 大图 / Larger image"><img src="./artworks/thumbs/aic-65916.jpg" loading="lazy" decoding="async" alt="运动" style="--ratio:0.9941037735849056"></a>
+        <h3>运动</h3><p lang="en">Movement</p>
+        <p class="meta">马斯登·哈特利 · 1913<br><span lang="en">Marsden Hartley</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/65916" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-65920">
+        <a href="./artworks/aic-65920.jpg" aria-label="普罗温斯敦 · 大图 / Larger image"><img src="./artworks/thumbs/aic-65920.jpg" loading="lazy" decoding="async" alt="普罗温斯敦" style="--ratio:0.8313609467455622"></a>
+        <h3>普罗温斯敦</h3><p lang="en">Provincetown</p>
+        <p class="meta">马斯登·哈特利 · 1916<br><span lang="en">Marsden Hartley</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/65920" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-90207">
+        <a href="./artworks/aic-90207.jpg" aria-label="运动第十号 · 大图 / Larger image"><img src="./artworks/thumbs/aic-90207.jpg" loading="lazy" decoding="async" alt="运动第十号" style="--ratio:1.2526002971768202"></a>
+        <h3>运动第十号</h3><p lang="en">Movement No. 10</p>
+        <p class="meta">马斯登·哈特利 · 1917<br><span lang="en">Marsden Hartley</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/90207" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-109819">
+        <a href="./artworks/aic-109819.jpg" aria-label="黄、黑、蓝、红、灰的菱形构成 · 大图 / Larger image"><img src="./artworks/thumbs/aic-109819.jpg" loading="lazy" decoding="async" alt="黄、黑、蓝、红、灰的菱形构成" style="--ratio:1"></a>
+        <h3>黄、黑、蓝、红、灰的菱形构成</h3><p lang="en">Lozenge Composition with Yellow, Black, Blue, Red, and Gray</p>
+        <p class="meta">皮特·蒙德里安 · 1921<br><span lang="en">Piet Mondrian</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/109819" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-65821">
+        <a href="./artworks/aic-65821.jpg" aria-label="构成（第一号）：灰与红 · 大图 / Larger image"><img src="./artworks/thumbs/aic-65821.jpg" loading="lazy" decoding="async" alt="构成（第一号）：灰与红" style="--ratio:0.9700805523590333"></a>
+        <h3>构成（第一号）：灰与红</h3><p lang="en">Composition (No. 1) Gray-Red</p>
+        <p class="meta">皮特·蒙德里安 · 1935<br><span lang="en">Piet Mondrian</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/65821" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-65937">
+        <a href="./artworks/aic-65937.jpg" aria-label="风景第三号：新墨西哥州卡什恩特里矿区 · 大图 / Larger image"><img src="./artworks/thumbs/aic-65937.jpg" loading="lazy" decoding="async" alt="风景第三号：新墨西哥州卡什恩特里矿区" style="--ratio:1.2870229007633587"></a>
+        <h3>风景第三号：新墨西哥州卡什恩特里矿区</h3><p lang="en">Landscape No. 3, Cash Entry Mines, New Mexico</p>
+        <p class="meta">马斯登·哈特利 · 1920<br><span lang="en">Marsden Hartley</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/65937" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-65925">
+        <a href="./artworks/aic-65925.jpg" aria-label="新英格兰的终点，新墨西哥的起点 · 大图 / Larger image"><img src="./artworks/thumbs/aic-65925.jpg" loading="lazy" decoding="async" alt="新英格兰的终点，新墨西哥的起点" style="--ratio:1.2451994091580503"></a>
+        <h3>新英格兰的终点，新墨西哥的起点</h3><p lang="en">The Last of New England—The Beginning of New Mexico</p>
+        <p class="meta">马斯登·哈特利 · 1918–19<br><span lang="en">Marsden Hartley</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/65925" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-69780">
+        <a href="./artworks/aic-69780.jpg" aria-label="意大利弗拉斯卡蒂托洛尼亚别墅的喷泉 · 大图 / Larger image"><img src="./artworks/thumbs/aic-69780.jpg" loading="lazy" decoding="async" alt="意大利弗拉斯卡蒂托洛尼亚别墅的喷泉" style="--ratio:0.7798334875115633"></a>
+        <h3>意大利弗拉斯卡蒂托洛尼亚别墅的喷泉</h3><p lang="en">The Fountain, Villa Torlonia, Frascati, Italy</p>
+        <p class="meta">约翰·辛格·萨金特 · 1907<br><span lang="en">John Singer Sargent</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/69780" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article><article id="aic-109780">
+        <a href="./artworks/aic-109780.jpg" aria-label="冬之爱 · 大图 / Larger image"><img src="./artworks/thumbs/aic-109780.jpg" loading="lazy" decoding="async" alt="冬之爱" style="--ratio:1.2600896860986548"></a>
+        <h3>冬之爱</h3><p lang="en">Love of Winter</p>
+        <p class="meta">乔治·贝洛斯 · 1914<br><span lang="en">George Wesley Bellows</span></p>
+        <a class="meta" href="https://www.artic.edu/artworks/109780" target="_blank" rel="noopener noreferrer">来源 / Source</a>
+      </article></div>
+      </section>
+</main></body></html>

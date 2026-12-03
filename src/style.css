@@ -3,6 +3,10 @@
 html, body, #app { width:100%; height:100%; margin:0; overflow:hidden; background:#080706; }
 button { color:inherit; font:inherit; }
 #scene { position:fixed; inset:0; width:100%; height:100%; touch-action:none; outline:none; }
+.catalog-link { position:fixed; z-index:8; top:92px; right:42px; color:#ead8b5; font-size:13px; background:#16110be0; padding:8px 10px; text-align:right; border:1px solid #a78954; text-decoration:none; }
+.catalog-link small { display:block; font-size:10px; }
+.viewing .catalog-link { display:none; }
+@media (max-width:800px) { .catalog-link { top:69px; right:14px; } }
 .chrome { transition:opacity .7s ease, transform .7s ease; }
 .ui-hidden .chrome { opacity:0; pointer-events:none; }
 .brand { position:fixed; z-index:5; top:clamp(24px,4vw,58px); left:clamp(24px,5vw,76px); text-transform:uppercase; pointer-events:none; }
