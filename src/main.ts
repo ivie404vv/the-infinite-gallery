@@ -394,14 +394,19 @@ function positionFlight(f:Flight,t:number,out:THREE.Object3D){
   out.updateMatrix();
 }
 
-async function createArtStream(){
-  const loader=new THREE.TextureLoader();
-  const jobs=artworks.map((a)=>new Promise<THREE.Texture>((resolve)=>{
-    loader.load(artworkUrl(a.image.replace('/artworks/', '/artworks/thumbs/')),t=>{t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());resolve(t)},undefined,()=>{
-      const c=document.createElement('canvas');c.width=256;c.height=320;const x=c.getContext('2d')!;const g=x.createLinearGradient(0,0,256,320);g.addColorStop(0,'#6f4a31');g.addColorStop(1,'#172438');x.fillStyle=g;x.fillRect(0,0,256,320);x.fillStyle='#dfc48c';x.font='24px serif';x.textAlign='center';x.fillText(a.title,128,150);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;resolve(t);
-    });
+function createArtStream(){
+  const placeholder = document.createElement('canvas');
+  placeholder.width = placeholder.height = 2;
+  const context = placeholder.getContext('2d')!;
+  context.fillStyle = '#33241a';
+  context.fillRect(0, 0, 2, 2);
+  const anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+  textures.push(...artworks.map(() => {
+    const texture = new THREE.CanvasTexture(placeholder);
+    texture.colorSpace = THREE.SRGBColorSpace;
+    texture.anisotropy = anisotropy;
+    return texture;
   }));
-  textures.push(...await Promise.all(jobs));
   const paintGeo=new THREE.PlaneGeometry(1,1);
   const frameShape=new THREE.Shape();
   frameShape.moveTo(-.56,-.56);frameShape.lineTo(.56,-.56);frameShape.lineTo(.56,.56);frameShape.lineTo(-.56,.56);frameShape.closePath();
@@ -430,6 +435,35 @@ async function createArtStream(){
     }
     pm.instanceMatrix.needsUpdate=true;fm.instanceMatrix.needsUpdate=true;if(fm.instanceColor)fm.instanceColor.needsUpdate=true;
   }
+}
+
+function loadArtTextures() {
+  const queue = [...flights.filter(f => f.featured), ...flights.filter(f => !f.featured)];
+  let next = 0;
+  async function worker() {
+    while (next < queue.length) {
+      const {artIndex} = queue[next++];
+      const src = artworkUrl(artworks[artIndex].image.replace('/artworks/', '/artworks/thumbs/'));
+      const image = new Image();
+      const loaded = await new Promise<boolean>(resolve => {
+        const finish = (ok: boolean) => {
+          clearTimeout(timer);
+          image.onload = image.onerror = null;
+          if (!ok) image.removeAttribute('src');
+          resolve(ok);
+        };
+        const timer = setTimeout(() => finish(false), 12000);
+        image.onload = () => finish(true);
+        image.onerror = () => finish(false);
+        image.src = src;
+      });
+      if (!loaded) continue;
+      const texture = textures[artIndex];
+      texture.image = image;
+      texture.needsUpdate = true;
+    }
+  }
+  for (let i = 0; i < (lowPower ? 4 : 7); i++) void worker();
 }
 
 function updateFlights(t:number){
@@ -689,7 +723,7 @@ function animate(){
 }
 
 async function init(){
-  createArchitecture();createDust();createNebulae();await createArtStream();updateFlights(0);loading.classList.add('hidden');runIntro();animate();
+  createArchitecture();createDust();createNebulae();createArtStream();updateFlights(0);loading.classList.add('hidden');runIntro();animate();loadArtTextures();
 }
 
 init().catch(err=>{console.error(err);loading.querySelector('p')!.textContent='无法加载藏品 · Unable to load the collection';});

@@ -1,6 +1,7 @@
 import ts from 'typescript';
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
+import { renderCatalog } from './render-catalog.mjs';
 
 const root = resolve(new URL('..', import.meta.url).pathname);
 const out = resolve(root, 'dist');
@@ -20,4 +21,5 @@ let html = await readFile(resolve(out, 'index.html'), 'utf8');
 html = html.replace('/src/main.ts','/src/main.js').replaceAll('"/src/', '"./src/').replaceAll('"/vendor/', '"./vendor/');
 await writeFile(resolve(out, 'index.html'), html);
 await writeFile(resolve(out, '.nojekyll'), '');
+await renderCatalog(out);
 console.log('Static fallback build created at dist/');

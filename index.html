@@ -19,6 +19,7 @@
         <div class="loading-mark">IG</div>
         <div class="loading-line"><i></i></div>
         <p>正在汇聚藏品 · Assembling the collection</p>
+        <a href="./catalog.html" style="color:#e9d9c0">打开轻量画册 · Open lightweight catalog</a>
       </div>
 
       <header class="brand chrome">
@@ -27,6 +28,7 @@
       </header>
 
       <button id="skipIntro" class="skip chrome">跳过开场 <span lang="en">Skip intro</span></button>
+      <a class="catalog-link chrome" href="./catalog.html">轻量画册 <small lang="en">Lightweight catalog</small></a>
       <nav id="periodNav" class="period-nav chrome" aria-label="艺术史时期 / Art history periods"></nav>
       <div id="cloudLabels" class="cloud-labels chrome"></div>
       <p class="timeline-note chrome">年份为本馆展品年代，地域与流派可并行。<small lang="en">Dates refer to exhibited works. Traditions overlap.</small></p>
@@ -90,6 +92,19 @@
       <div class="vignette"></div>
       <div class="grain"></div>
     </div>
+    <script>
+      const loading = document.getElementById('loading');
+      window.addEventListener('error', event => {
+        if (event.target?.type === 'module' && !loading.classList.contains('hidden')) {
+          loading.querySelector('p').textContent = '3D 资源加载失败，可打开轻量画册 · Open the catalog if 3D is unavailable';
+        }
+      }, true);
+      setTimeout(() => {
+        if (!loading.classList.contains('hidden')) {
+          loading.querySelector('p').textContent = '3D 加载较慢，可先打开轻量画册 · 3D is taking longer than expected';
+        }
+      }, 6500);
+    </script>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

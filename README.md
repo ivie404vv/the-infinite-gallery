@@ -6,6 +6,8 @@ The Infinite Gallery organizes 100 artworks into seven real-time 3D nebulae. Eac
 
 Original hosted edition: [The Infinite Gallery](https://the-infinite-gallery.iviejin.chatgpt.site/).
 
+[GitHub Pages](https://ivie404vv.github.io/the-infinite-gallery/) · [轻量画册 / Lightweight catalog](https://ivie404vv.github.io/the-infinite-gallery/catalog.html), with 100 works and no JavaScript or WebGL requirement.
+
 ## Run locally
 
 ```bash
